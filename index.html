@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PEROKOK PINTAR — Platform Komunitas PT. Laku Laku Niaga</title>
+<meta name="description" content="Platform komunitas PEROKOK PINTAR: jaringan distributor, produk PATRIA legal ber-cukai, repeat order, dan komisi transparan. Lihat video, skema bonus, dan tutorial akun AGEN.">
+<meta property="og:title" content="PEROKOK PINTAR — Kebiasaan jadi Sumber Income">
+<meta property="og:description" content="Daftar jadi Distributor Rp 50.000, ikuti 3 langkah, dan pelajari seluruh skema bonus lewat video.">
+<meta property="og:image" content="media/presentasi.jpg">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#04281a;--g1:#06361e;--g2:#0c5a33;--g3:#12874b;--gold:#ffd24a;--gold2:#f5b700;--cream:#fff8e1;--ink:#10241a;--mut:#4b6556;--line:#e4eadf;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#fbfdf8;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.2vw,46px)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--g3);background:#e6f5ec;padding:6px 14px;border-radius:99px;margin-bottom:14px}
+.dark .eyebrow{background:rgba(255,210,74,.14);color:var(--gold)}
+.sec{padding:clamp(60px,8vw,110px) 0}
+.lead{font-size:clamp(16px,1.6vw,19px);color:var(--mut);max-width:720px;margin-top:14px}
+.dark{background:radial-gradient(1200px 600px at 85% -10%,rgba(18,135,75,.35),transparent 60%),linear-gradient(180deg,var(--g1),var(--g0));color:#fff}
+.dark .lead{color:#c9e3d3}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:99px;padding:15px 28px;font-size:16px;transition:.2s;border:3px solid transparent;cursor:pointer}
+.btn-gold{background:linear-gradient(100deg,var(--gold),var(--gold2));color:var(--g1);box-shadow:0 8px 0 rgba(0,0,0,.22)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 12px 0 rgba(0,0,0,.2)}
+.btn-line{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-dk{background:var(--g2);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(4,40,26,.92);backdrop-filter:blur(10px);border-bottom:2px solid rgba(255,210,74,.35)}
+.nav{display:flex;align-items:center;gap:22px;height:84px}
+.nav .brand{display:flex;align-items:center;gap:14px;color:#fff;font-weight:800;font-size:27px;letter-spacing:.01em}
+.nav .brand img{height:58px;width:auto}
+.nav ul{display:flex;gap:22px;list-style:none;margin-left:auto}
+.nav ul a{color:#cfe6d8;font-weight:600;font-size:15px}
+.nav ul a:hover{color:var(--gold)}
+.nav .btn{padding:10px 20px;font-size:14px;box-shadow:0 5px 0 rgba(0,0,0,.25)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,90px) 0 0}
+.hero:before{content:'';position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 72% 60%,rgba(255,210,74,.07) 0 6deg,transparent 6deg 14deg);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(36px,5.6vw,68px)}
+.hero h1 em{font-style:normal;color:var(--gold);background:linear-gradient(transparent 62%,rgba(255,210,74,.22) 0)}
+.hero p{margin:20px 0 28px;font-size:clamp(16px,1.7vw,20px);color:#d3ebdd;max-width:600px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chip{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,210,74,.4);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--gold);display:block}
+.hvis{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:520px}
+.phone{position:relative;width:min(290px,70vw);aspect-ratio:9/16;border-radius:38px;border:8px solid #0b0b0b;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 4px var(--gold);overflow:hidden;z-index:2;margin-bottom:34px}
+.phone video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.hero .gm{position:absolute;left:-30px;bottom:0;width:min(270px,44%);z-index:3;filter:drop-shadow(0 14px 18px rgba(0,0,0,.4))}
+.float{position:absolute;z-index:4;background:#fff;color:var(--g1);font-weight:800;font-size:14px;padding:9px 16px;border-radius:14px;border:3px solid var(--g1);box-shadow:5px 6px 0 rgba(0,0,0,.28);animation:fl 3.2s ease-in-out infinite}
+.hero .gm.gmw{left:auto;right:-20px;width:min(170px,28%)}
+.f1{top:40px;right:-6px;transform:rotate(6deg)}
+.f2{top:40px;left:-6px;transform:rotate(-6deg);animation-delay:.8s}
+.f3{bottom:70px;right:-4px;transform:rotate(5deg);animation-delay:1.6s;background:var(--gold)}
+@keyframes fl{50%{translate:0 -10px}}
+.stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;background:var(--gold);color:var(--g1);border-radius:28px 28px 0 0}
+.stats div{padding:22px 18px;text-align:center;border-right:2px solid rgba(6,54,30,.18)}
+.stats div:last-child{border:0}
+.stats b{display:block;font-size:clamp(22px,3vw,34px);font-weight:800}
+.stats span{font-size:13px;font-weight:700}
+/* cards */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:26px;transition:.25s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(6,54,30,.12);border-color:var(--gold)}
+.card img.ic{width:84px;height:84px;object-fit:contain;margin-bottom:12px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,210,74,.3)}
+.dark .card p{color:#bfdccb}
+/* produk */
+.prod{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.prod .pic{position:relative;background:radial-gradient(circle,#fff3c4,#ffe27a 60%,#f5b700);border-radius:34px;padding:30px;border:4px solid var(--g1);box-shadow:10px 12px 0 rgba(6,54,30,.25)}
+.badge-leg{position:absolute;right:-14px;top:-18px;background:var(--g2);color:#fff;font-weight:800;border-radius:16px;padding:10px 16px;font-size:13px;border:3px solid var(--gold);transform:rotate(5deg);line-height:1.3}
+.ticks{list-style:none;margin-top:18px;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.ticks li:before{content:'';flex:0 0 24px;height:24px;border-radius:50%;background:var(--g3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain;margin-top:2px}
+.price{margin-top:30px}
+.price .card{text-align:center;padding:22px 18px}
+.price small{font-weight:700;color:var(--mut);display:block;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.price b{display:block;font-size:clamp(24px,3vw,34px);color:var(--g2);margin:6px 0 2px}
+.price .hl{background:linear-gradient(160deg,var(--g2),var(--g1));color:#fff;border-color:var(--gold)}
+.price .hl small{color:#bfe3cc}.price .hl b{color:var(--gold)}
+/* steps */
+.steps{display:grid;gap:30px;margin-top:46px}
+.step{display:grid;grid-template-columns:120px 1fr;gap:28px;background:#fff;border-radius:30px;padding:30px;border:3px solid var(--g1);box-shadow:10px 12px 0 rgba(6,54,30,.18);position:relative}
+.step .no{width:100px;height:100px;border-radius:50%;background:linear-gradient(140deg,var(--gold),var(--gold2));color:var(--g1);font-weight:800;font-size:48px;display:grid;place-items:center;border:5px solid var(--g1)}
+.step h3{font-size:clamp(22px,2.8vw,32px);margin-bottom:6px}
+.step p{color:var(--mut)}
+.step .pill{display:inline-block;background:#e6f5ec;color:var(--g2);font-weight:800;border-radius:99px;padding:5px 14px;font-size:13px;margin:0 6px 6px 0}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.mini div{background:var(--cream);border:2px solid #f1dd96;border-radius:16px;padding:14px 16px}
+.mini b{display:block;color:var(--g2);font-size:17px}
+.mini span{font-size:14px;color:var(--mut)}
+/* tabel */
+.tw{color:var(--ink);overflow-x:auto;margin-top:24px;border-radius:18px;border:3px solid var(--g1);background:#fff;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
+th,td{padding:13px 16px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:var(--g1);color:#fff;font-weight:800;font-size:14px;white-space:nowrap}
+th.s{background:linear-gradient(100deg,#eceff1,#b0bec5);color:var(--g1)}
+th.g{background:linear-gradient(100deg,var(--gold),var(--gold2));color:var(--g1)}
+th.p{background:linear-gradient(100deg,#37474f,#1b252a)}
+td:first-child{font-weight:800;text-align:left;background:#fff8dc;color:var(--g1)}
+td.dim{opacity:.38}
+tr:last-child td{border-bottom:0}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.sim{margin-top:30px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:linear-gradient(120deg,var(--g2),var(--g1));color:#fff;border-radius:28px;padding:28px 34px;border:3px solid var(--gold)}
+.sim img{width:110px}
+.sim b{color:var(--gold);font-size:clamp(26px,4vw,44px);display:block;line-height:1.1}
+.sim p{color:#cfe8da;font-size:15px;margin-top:6px}
+/* bonus tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.tile{background:rgba(255,255,255,.07);border:2px solid rgba(255,210,74,.35);border-radius:24px;padding:26px}
+.tile img{width:80px;margin-bottom:10px}
+.tile h3{font-size:20px;color:var(--gold);margin-bottom:6px}
+.tile p{color:#c4e0cf;font-size:15px}
+.tile b{color:#fff}
+/* video */
+.vmain{margin-top:36px;display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:start}
+.vbox{position:relative;border-radius:24px;overflow:hidden;border:4px solid var(--g1);box-shadow:10px 12px 0 rgba(6,54,30,.2);background:#000}
+.vbox video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+.chap{list-style:none;display:grid;gap:8px;max-height:440px;overflow:auto;padding-right:6px}
+.chap li{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.2s}
+.chap li:hover,.chap li.on{border-color:var(--gold2);background:var(--cream)}
+.chap li span{flex:0 0 52px;font-variant-numeric:tabular-nums;color:var(--g3);font-size:13px}
+.vphones{display:flex;gap:34px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.vp{text-align:center;max-width:300px}
+.vp .phone{margin:0 auto 18px}
+.vp h3{font-size:19px}.vp p{font-size:14px;color:var(--mut)}
+/* tutorial */
+.tut{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.tut .card ol,.tut .card ul{margin:10px 0 0 18px;color:var(--mut);font-size:14.5px}
+.tut .card li{margin:3px 0}
+.dbl{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--gold);color:var(--g1);border-radius:28px;padding:28px 34px;border:3px solid var(--g1);box-shadow:8px 10px 0 rgba(0,0,0,.25)}
+.dbl img{width:130px}
+.dbl h3{font-size:clamp(22px,3vw,32px)}
+/* cta akhir */
+.final{position:relative;overflow:hidden;text-align:center}
+.final .wrap{position:relative;z-index:2}
+.final h2{max-width:800px;margin:0 auto}
+.final .gm2{position:absolute;bottom:0;width:230px;z-index:1;opacity:.95}
+.final .l{left:3%}.final .r{right:3%}
+.edu{display:grid;grid-template-columns:320px 1fr;gap:46px;align-items:center;background:#fff;border:3px solid var(--g1);border-radius:34px;padding:34px;box-shadow:10px 12px 0 rgba(6,54,30,.18)}
+.edu .ph{border-radius:50%;overflow:hidden;border:6px solid var(--gold);box-shadow:0 0 0 5px var(--g1);aspect-ratio:1;width:100%;max-width:320px;margin:0 auto}
+.edu .ph img{width:100%;height:100%;object-fit:cover}
+.edu h2{font-size:clamp(26px,3.6vw,40px)}
+.nb{white-space:nowrap}
+.btn.wa{white-space:nowrap;background:#25d366;color:#fff;box-shadow:0 8px 0 rgba(0,0,0,.22)}
+.btn.wa:hover{transform:translateY(-3px)}
+.wafab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+@media(max-width:760px){.edu{grid-template-columns:1fr;text-align:center;padding:26px}.edu .cta-row{justify-content:center}.edu .lead{margin-left:auto;margin-right:auto}}
+footer{background:var(--g0);color:#9fc2ae;padding:40px 0;font-size:14px;text-align:center}
+footer b{color:var(--gold)}
+footer .logo{height:64px;margin:0 auto 12px}
+.reveal{opacity:0;transform:translateY(30px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.ptlogo{width:96px;height:96px;margin:0 auto 14px;border-radius:50%}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,330px));gap:34px;justify-content:center;margin-top:40px}
+.person{background:rgba(255,255,255,.06);border:2px solid rgba(255,210,74,.4);border-radius:26px;padding:16px 16px 22px;text-align:center}
+.person .pf{border-radius:18px;overflow:hidden;border:4px solid var(--gold);aspect-ratio:4/4.5;background:#000}
+.person .pf img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.person b{display:block;margin-top:16px;font-size:26px;color:var(--gold);letter-spacing:.02em}
+.person span{display:block;color:#c4e0cf;font-size:14.5px;font-weight:600;margin-top:2px}
+.legh{text-align:center;margin-top:60px;font-size:clamp(22px,3vw,32px);color:var(--gold)}
+.legal{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.lg{flex:1 1 170px;max-width:210px;border:0;background:none;cursor:zoom-in;padding:0;transition:.2s}
+.lg:hover{transform:translateY(-6px)}
+.lg img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:min(96vw,720px);max-height:92vh;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lbx{position:absolute;right:18px;top:12px;font-size:44px;line-height:1;color:#fff;background:none;border:0;cursor:pointer}
+@media(max-width:640px){.people{grid-template-columns:1fr}.lg{flex:1 1 42%;max-width:48%}}
+.ttabs{display:flex;gap:10px;margin-top:30px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.ttab{flex:0 0 auto;border:2px solid rgba(255,210,74,.45);background:rgba(255,255,255,.06);color:#e9f6ee;font:inherit;font-weight:700;font-size:15px;padding:11px 20px;border-radius:99px;cursor:pointer;transition:.2s;white-space:nowrap}
+.ttab:hover{border-color:var(--gold)}
+.ttab.on{background:linear-gradient(100deg,var(--gold),var(--gold2));color:var(--g1);border-color:var(--gold)}
+.tpanel{display:grid;grid-template-columns:330px 1fr;gap:48px;align-items:start;margin-top:26px}
+.tpanel .phone{margin:0 auto;width:min(310px,72vw)}
+.tinfo h3{font-size:clamp(24px,3.2vw,36px);color:var(--gold)}
+.tdesc{color:#c4e0cf;margin:8px 0 18px;font-size:16px}
+.tsteps{list-style:none;counter-reset:s;display:grid;gap:10px}
+.tsteps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,210,74,.28);border-radius:16px;padding:12px 16px;font-weight:600;font-size:15.5px;color:#eef8f2}
+.tsteps li:before{content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:var(--g1);font-weight:800;display:grid;place-items:center;font-size:14px}
+@media(max-width:860px){.tpanel{grid-template-columns:1fr;gap:28px}}
+.nav ul a,.nav .brand{white-space:nowrap}
+@media(max-width:1100px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:980px){
+ .hgrid,.prod,.vmain{grid-template-columns:1fr}
+ .g3,.g4,.tiles,.tut{grid-template-columns:repeat(2,1fr)}
+ .hero .gm{left:0}
+ .hvis{min-height:480px;margin-top:20px}
+ .nav ul{display:none}.nav .btn{margin-left:auto}
+ .final .gm2{display:none}
+}
+@media(max-width:640px){
+ .g3,.g2,.g4,.tiles,.tut,.mini{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:2px solid rgba(6,54,30,.18)}
+ .step{grid-template-columns:1fr;padding:22px}.step .no{width:70px;height:70px;font-size:34px}
+ .sim,.dbl{grid-template-columns:1fr;text-align:center;padding:24px}.sim img,.dbl img{margin:0 auto}
+ .nav .brand span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.float{animation:none}.reveal{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><img src="img/logo.webp" alt="Perokok Pintar"><span>PEROKOK PINTAR</span></a>
+  <ul>
+   <li><a href="#tentang">Tentang</a></li><li><a href="#produk">Produk</a></li><li><a href="#langkah">3 Langkah</a></li>
+   <li><a href="#bonus">Bonus</a></li><li><a href="#karir">Karir</a></li><li><a href="#video">Video</a></li><li><a href="#tutorial">Tutorial</a></li><li><a href="#agen">Akun Agen</a></li><li><a href="#edukasi">Hubungi</a></li>
+  </ul>
+  <a class="btn btn-gold" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Gabung</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero dark">
+ <div class="wrap">
+  <div class="hgrid">
+   <div>
+    <span class="eyebrow">Platform Komunitas · PT. Laku Laku Niaga</span>
+    <h1>Kebiasaan merokok, kini bisa jadi <em>sumber income harian</em></h1>
+    <p>PEROKOK PINTAR menyatukan jaringan distributor, produk legal ber-cukai, pesanan repeat order, dan perhitungan komisi — transparan, cepat, terpusat, dan adil bagi semua mitra.</p>
+    <div class="cta-row">
+     <a class="btn btn-gold" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Gabung Sekarang →</a>
+     <a class="btn btn-line" href="#video">▶ Tonton Video</a>
+    </div>
+    <div class="chips">
+     <span class="chip"><i></i>Produk legal &amp; ber-cukai</span>
+     <span class="chip"><i></i>Bonus real-time</span>
+     <span class="chip"><i></i>Keanggotaan seumur hidup</span>
+    </div>
+   </div>
+   <div class="hvis">
+    <img class="gm" src="img/gm-menang.webp" alt="" width="270">
+    <img class="gm gmw" src="img/gm-wanita.webp" alt="" width="200">
+    <div class="phone"><video src="media/intro.mp4" poster="media/intro.jpg" controls playsinline preload="none"></video></div>
+    <span class="float f1">Mau tau rahasianya?</span>
+    <span class="float f2">Cair real-time</span>
+    <span class="float f3">Yuk, gabung!</span>
+   </div>
+  </div>
+  <div class="stats">
+   <div><b>Rp 50.000</b><span>PIN Registrasi Distributor</span></div>
+   <div><b>12 Generasi</b><span>kedalaman bonus penuh</span></div>
+   <div><b>3 Langkah</b><span>Registrasi · D-Plus · RO</span></div>
+   <div><b>Seumur hidup</b><span>keanggotaan, bisa diwariskan</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="tentang">
+ <div class="wrap">
+  <span class="eyebrow">Tentang Platform</span>
+  <h2 class="reveal">Pengeluaran rutin yang selama ini hangus, ditata jadi sistem</h2>
+  <p class="lead reveal">Melalui platform PEROKOK PINTAR besutan PT. Laku Laku Niaga, ada terobosan baru: semua unsur yang biasanya terpisah diintegrasikan dalam satu ekosistem digital.</p>
+  <div class="grid g4" style="margin-top:38px">
+   <div class="card reveal"><img class="ic" src="img/ic-jaringan.webp" alt=""><h3>Jaringan Distributor</h3><p>Komunitas mitra yang saling terhubung lewat sistem referral.</p></div>
+   <div class="card reveal"><img class="ic" src="img/ic-platform.webp" alt=""><h3>Produk Rokok</h3><p>Produk PATRIA Dwipantara yang legal dan ber-cukai.</p></div>
+   <div class="card reveal"><img class="ic" src="img/ic-ro.webp" alt=""><h3>Repeat Order</h3><p>Beli ulang yang sudah rutin Anda lakukan, kini tercatat dan berbonus.</p></div>
+   <div class="card reveal"><img class="ic" src="img/ic-laporan.webp" alt=""><h3>Komisi Transparan</h3><p>Perhitungan komisi otomatis, cepat, terpusat, dan adil.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="produk" style="background:#f3f8ee">
+ <div class="wrap">
+  <div class="prod">
+   <div class="pic reveal"><img src="img/produk.webp" alt="Produk PATRIA Dwipantara"><span class="badge-leg">LEGAL · BER-CUKAI<br>NPPBKC</span></div>
+   <div>
+    <span class="eyebrow">Produk</span>
+    <h2 class="reveal">PATRIA Dwipantara, Clove Cardio Blend</h2>
+    <p class="lead reveal">Racikan tembakau pilihan dengan cengkeh kaya eugenol, biji kapulaga, dan madu — cita rasa halus, sensasi segar di tenggorokan, dan tarikan yang ringan.</p>
+    <ul class="ticks reveal">
+     <li>Produk legal, ber-CUKAI, dan memiliki surat izin edar</li>
+     <li>NPPBKC: Nomor Pokok Pengusaha Barang Kena Cukai</li>
+     <li>Harga ramah di kantong, sama dengan harga rokok di warung atau minimarket</li>
+    </ul>
+   </div>
+  </div>
+  <div class="grid g3 price">
+   <div class="card reveal hl"><small>Harga Distributor</small><b>Rp 135.000</b><span>per slop · Rp 13.500 per bungkus</span></div>
+   <div class="card reveal"><small>Harga Reseller</small><b>Rp 135.000</b><span>per slop, min. 3 slop · cashback Rp 5.000 per slop</span></div>
+   <div class="card reveal"><small>Harga Konsumen</small><b>Rp 150.000</b><span>per slop · Rp 15.000 per bungkus</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="langkah">
+ <div class="wrap">
+  <span class="eyebrow">Cara Bergabung</span>
+  <h2 class="reveal">Tiga langkah, mulai dari yang paling mudah</h2>
+  <div class="steps">
+   <div class="step reveal">
+    <div class="no">1</div>
+    <div>
+     <h3>Registrasi Distributor</h3>
+     <p>Daftar dengan membeli 1 PIN Registrasi <b>Rp 50.000</b>. Dengan itu Anda mendapatkan:</p>
+     <div class="mini"><div><b>Seumur hidup</b><span>keanggotaan, bisa diwariskan</span></div><div><b>2 bungkus PATRIA</b><span>produk langsung untuk Anda</span></div><div><b>Akses sistem</b><span>digital + komisi Afiliasi</span></div></div>
+     <p style="margin-top:16px"><span class="pill">Bonus Afiliasi Rp 25.000 per orang</span><span class="pill">Tanpa batas kelebaran jaringan</span><span class="pill">Real-time · cair min. Rp 25.000</span><span class="pill">Masuk rekening mulai jam 13.00 WIB</span></p>
+    </div>
+   </div>
+   <div class="step reveal">
+    <div class="no">2</div>
+    <div>
+     <h3>Distributor Plus (D-Plus)</h3>
+     <p>Untuk memaksimalkan potensi, lanjut ke program D-Plus — bisa dibeli bertahap atau di-upgrade. Nominal bonus sama di semua paket; yang membedakan adalah <b>kedalaman generasi</b>.</p>
+     <div class="mini"><div><b>Silver · Rp 135.000</b><span>belanja 1 slop · bonus hingga 5 generasi</span></div><div><b>Gold · Rp 405.000</b><span>belanja 3 slop · bonus hingga 8 generasi</span></div><div><b>Platinum · Rp 675.000</b><span>belanja 5 slop · bonus penuh 12 generasi</span></div></div>
+    </div>
+   </div>
+   <div class="step reveal">
+    <div class="no">3</div>
+    <div>
+     <h3>Repeat Order (RO)</h3>
+     <p>Rokok adalah produk <b>fast moving, fast selling, dan high demand</b>. Habis, beli lagi — kebiasaan yang sudah Anda jalani bertahun-tahun, kini tercatat dalam sistem.</p>
+     <p style="margin-top:12px">Akumulasi 10 bungkus, atau 1 slop, atau 3 slop ke atas mendapat cashback dan membuat akun Anda berstatus <b>COMPLETE RO</b> — berhak atas <b>Loyalty Bonus RO</b> dari Generasi 1 sampai 12.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec dark" id="bonus">
+ <div class="wrap">
+  <span class="eyebrow">Skema Bonus</span>
+  <h2 class="reveal">Rincian bonus, terbuka dan bisa dihitung</h2>
+  <p class="lead reveal">Semua bonus bersifat real-time dan bisa dicairkan. Bonus Afiliasi dan D-Plus masuk rekening mulai jam 13.00 WIB; Loyalty Bonus RO bisa dicairkan setiap hari setelah jam 00.00 WIB.</p>
+
+  <h3 style="margin-top:44px;font-size:26px">Bonus D-Plus per generasi</h3>
+  <div class="tw reveal">
+   <table>
+    <thead><tr><th>Generasi</th><th class="s">Silver</th><th class="g">Gold</th><th class="p">Platinum</th></tr></thead>
+    <tbody>
+     <tr><td>Generasi 1</td><td>Rp 25.000</td><td>Rp 75.000</td><td>Rp 125.000</td></tr>
+     <tr><td>Generasi 2</td><td>Rp 5.000</td><td>Rp 15.000</td><td>Rp 25.000</td></tr>
+     <tr><td>Generasi 3</td><td>Rp 3.000</td><td>Rp 9.000</td><td>Rp 15.000</td></tr>
+     <tr><td>Generasi 4</td><td>Rp 2.000</td><td>Rp 6.000</td><td>Rp 10.000</td></tr>
+     <tr><td>Generasi 5</td><td>Rp 1.000</td><td>Rp 3.000</td><td>Rp 5.000</td></tr>
+     <tr><td>Generasi 6 – 12</td><td class="dim">Rp 500</td><td>Rp 1.500</td><td>Rp 2.500</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note" style="color:#9fc2ae">Batas generasi: Silver s/d 5 · Gold s/d 8 · Platinum s/d 12.</p>
+
+  <h3 style="margin-top:44px;font-size:26px">Loyalty Bonus RO</h3>
+  <div class="tw reveal">
+   <table>
+    <thead><tr><th>Generasi</th><th>Per slop</th><th>Per bungkus</th></tr></thead>
+    <tbody>
+     <tr><td>Generasi 1</td><td>Rp 5.000</td><td>Rp 500</td></tr>
+     <tr><td>Generasi 2</td><td>Rp 3.000</td><td>Rp 300</td></tr>
+     <tr><td>Generasi 3</td><td>Rp 2.000</td><td>Rp 200</td></tr>
+     <tr><td>Generasi 4</td><td>Rp 1.000</td><td>Rp 100</td></tr>
+     <tr><td>Generasi 5 – 12</td><td>Rp 500</td><td>Rp 50</td></tr>
+    </tbody>
+   </table>
+  </div>
+
+  <div class="sim reveal">
+   <img src="img/ic-simulasi.webp" alt="">
+   <div>
+    <b>Potensi hingga Rp 152 Milyar</b>
+    <p>Bila Anda dan team menjalankan anjuran sistem — masing-masing duplikasi referral 5, dan belanja hanya 10 bungkus (1 slop) per 30 hari — potensi Loyalty Bonus RO Generasi 1 sampai 12 dapat mencapai angka tersebut per bulan.</p>
+   </div>
+  </div>
+
+  <div class="tiles">
+   <div class="tile reveal"><img src="img/ic-bonus.webp" alt=""><h3>Bonus Afiliasi</h3><p>Rp 25.000 setiap Anda mereferensikan distributor baru. <b>Real-time</b>, tanpa batas kelebaran jaringan.</p></div>
+   <div class="tile reveal"><img src="img/ic-dplus.webp" alt=""><h3>Bonus D-Plus</h3><p>Sampai 12 generasi sesuai paket. <b>Real-time</b>, masuk rekening mulai jam 13.00 WIB.</p></div>
+   <div class="tile reveal"><img src="img/ic-loyalty.webp" alt=""><h3>Loyalty Bonus RO</h3><p>Dari setiap pembelian di dalam jaringan Anda. Bisa dicairkan <b>setiap hari</b> setelah jam 00.00 WIB.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="karir">
+ <div class="wrap">
+  <span class="eyebrow">Jenjang Karir · Leadership</span>
+  <h2 class="reveal">Peringkat tidak pernah turun</h2>
+  <p class="lead reveal">Omset belanja RO group dihitung otomatis pada tiap jalur, akumulasi tanpa batas waktu. Tidak perlu ada bintang di bawah team Anda untuk naik ke peringkat berikutnya.</p>
+  <div class="tw reveal" style="margin-top:34px">
+   <table>
+    <thead><tr><th>Peringkat</th><th>Akumulasi</th><th>Bonus Omset Group</th><th>Per slop</th><th>CTO</th><th>Year End Bonus</th></tr></thead>
+    <tbody>
+     <tr><td>STAR-3</td><td>100 slop × 3 group</td><td>1%</td><td>Rp 1.350</td><td>—</td><td>—</td></tr>
+     <tr><td>STAR-4</td><td>100 slop × 4 group</td><td>1,5%</td><td>Rp 2.025</td><td>—</td><td>—</td></tr>
+     <tr><td>STAR-5</td><td>100 slop × 5 group</td><td>2%</td><td>Rp 2.700</td><td>—</td><td>—</td></tr>
+     <tr><td>ADVISOR</td><td>500 slop × 5 group</td><td>2,5%</td><td>Rp 3.375</td><td>—</td><td>—</td></tr>
+     <tr><td>SUPERVISOR</td><td>2.500 slop × 5 group</td><td>3%</td><td>Rp 4.050</td><td>0,25%</td><td>Tour Asia</td></tr>
+     <tr><td>MANAGER</td><td>12.500 slop × 5 group</td><td>3,5%</td><td>Rp 4.725</td><td>0,50%</td><td>1 unit Yamaha X-MAX</td></tr>
+     <tr><td>GENERAL MANAGER</td><td>62.500 slop × 5 group</td><td>4%</td><td>Rp 5.400</td><td>0,75%</td><td>1 unit Suzuki XL7</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="grid g3" style="margin-top:30px">
+   <div class="card reveal"><img class="ic" src="img/ic-jenjang.webp" alt=""><h3>Tanpa batas waktu</h3><p>Omset RO terakumulasi terus — kapan pun, membawa Anda naik peringkat.</p></div>
+   <div class="card reveal"><img class="ic" src="img/ic-target.webp" alt=""><h3>Tidak pernah turun</h3><p>Peringkat yang sudah dicapai tetap menjadi milik Anda.</p></div>
+   <div class="card reveal"><img class="ic" src="img/ic-yearend.webp" alt=""><h3>Year End Bonus</h3><p>Dari Tour Asia, motor Yamaha X-MAX, hingga mobil Suzuki XL7.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="video" style="background:#f3f8ee">
+ <div class="wrap">
+  <span class="eyebrow">Video</span>
+  <h2 class="reveal">Lihat penjelasan lengkapnya</h2>
+  <p class="lead reveal">Satu video presentasi menyeluruh dan satu video perkenalan singkat. Putar langsung di sini; tutorial langkah demi langkah ada di bagian berikutnya.</p>
+  <div class="vmain">
+   <div class="vbox reveal"><video id="vmain" src="media/presentasi.mp4" poster="media/presentasi.jpg" controls playsinline preload="none"></video></div>
+   <ul class="chap" id="chap">
+    <li data-t="0"><span>0:00</span>Pengeluaran jadi income</li>
+    <li data-t="20"><span>0:20</span>Platform &amp; terobosan baru</li>
+    <li data-t="34"><span>0:34</span>Produk PATRIA &amp; legalitas</li>
+    <li data-t="57"><span>0:57</span>Harga produk</li>
+    <li data-t="79"><span>1:19</span>Langkah 1 · Registrasi</li>
+    <li data-t="120"><span>2:00</span>Langkah 2 · D-Plus</li>
+    <li data-t="178"><span>2:58</span>Rincian bonus D-Plus</li>
+    <li data-t="256"><span>4:16</span>Langkah 3 · Repeat Order</li>
+    <li data-t="291"><span>4:51</span>Loyalty Bonus RO</li>
+    <li data-t="372"><span>6:12</span>Jenjang karir · Leadership</li>
+    <li data-t="490"><span>8:10</span>Saatnya berubah</li>
+   </ul>
+  </div>
+  <div class="vphones">
+   <div class="vp reveal"><div class="phone"><video src="media/intro.mp4" poster="media/intro.jpg" controls playsinline preload="none"></video></div><h3>Perkenalan 10 detik</h3><p>Cocok dibagikan ke WhatsApp &amp; status.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec dark" id="tutorial">
+ <div class="wrap">
+  <span class="eyebrow">Pusat Tutorial</span>
+  <h2 class="reveal">Tutorial langkah demi langkah</h2>
+  <p class="lead reveal">Dari daftar sampai tarik saldo — pilih topiknya, tonton videonya, dan ikuti daftar langkah di sebelahnya.</p>
+  <div class="ttabs reveal" id="ttabs" role="tablist"></div>
+  <div class="tpanel reveal">
+   <div class="phone"><video id="tv" controls playsinline preload="none"></video></div>
+   <div class="tinfo">
+    <h3 id="tt"></h3>
+    <p id="td" class="tdesc"></p>
+    <ol id="ts" class="tsteps"></ol>
+    <div class="cta-row" style="margin-top:22px">
+     <a class="btn btn-gold" id="tcta" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Daftar Sekarang →</a>
+     <a class="btn btn-line" href="https://wa.me/6285876454886?text=Halo%20Mr.%20Yasin%2C%20saya%20butuh%20bantuan%20tutorial." target="_blank" rel="noopener">Tanya Mr.&nbsp;Yasin</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="agen">
+ <div class="wrap">
+  <span class="eyebrow">Tutorial Akun AGEN</span>
+  <h2 class="reveal">Menu AGEN: kelola stok, jual, dan kirim</h2>
+  <p class="lead reveal">Masuk ke akun Distributor, klik menu AGEN. Berikut ringkasan tiap menu — versi lengkapnya ada di video tutorial.</p>
+  <div class="tut">
+   <div class="card reveal"><img class="ic" src="img/dompet.webp" alt=""><h3>Beranda</h3><ul><li>Nama dan kota AGEN</li><li>Saldo Agen: saldo modal untuk belanja ulang atau dicairkan</li><li>Saldo Utama: semua bonus akun utama</li><li>Pesanan, Perlu Diproses, Nilai Stock</li></ul></div>
+   <div class="card reveal"><img class="ic" src="img/kardus.webp" alt=""><h3>Produk</h3><ul><li>Lihat stok atau sisa stok AGEN</li><li>Slop dalam satuan bungkus (60 = 6 slop)</li><li>PIN dalam satuan PIN</li></ul></div>
+   <div class="card reveal"><img class="ic" src="img/ic-registrasi.webp" alt=""><h3>Jual</h3><ul><li>Belanja per-bungkus, dibayar CASH ke AGEN</li><li>Harga jual Rp 15.000 · modal Rp 13.500 · untung Rp 1.500 per bungkus</li><li>Isi username → CEK → pilih produk → jumlah → Catat Penjualan</li></ul></div>
+   <div class="card reveal"><img class="ic" src="img/ic-ro.webp" alt=""><h3>Katalog</h3><ul><li>Belanja ulang (RO) AGEN</li><li>RO PIN: plus otomatis 10 PIN</li><li>RO Slop: isi jumlah bungkus (100 bungkus = 10 slop)</li><li>Bayar dengan Saldo Agen atau transfer, lalu Konfirmasi Terima</li></ul></div>
+   <div class="card reveal"><img class="ic" src="img/notif.webp" alt=""><h3>Kirim</h3><ul><li>Cek minimal 1 kali sehari</li><li>Diproses → packaging rapi → isi nomor resi (opsional) → KIRIM</li><li>Dikirim → SELESAIKAN → OK → SELESAI</li></ul></div>
+   <div class="card reveal"><img class="ic" src="img/tarik.webp" alt=""><h3>Saldo masuk</h3><p>Setelah SELESAI, saldo modal AGEN dan bonus AGEN otomatis masuk ke akun Anda.</p></div>
+  </div>
+  <div class="dbl reveal">
+   <img src="img/gm-tertawa.webp" alt="">
+   <div><h3>Selamat! Sebagai AGEN, Anda mendapat DOUBLE KEUNTUNGAN</h3><p style="margin-top:6px;font-weight:600">Keuntungan pertama sebagai DISTRIBUTOR, keuntungan kedua sebagai AGEN.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec dark" id="perusahaan">
+ <div class="wrap">
+  <div style="text-align:center">
+   <img class="ptlogo" src="img/logo-pt.webp" alt="PT. Laku Laku Niaga" width="96" height="96">
+   <span class="eyebrow">Tentang Perusahaan</span>
+   <h2 class="reveal">PT. Laku Laku Niaga</h2>
+   <p class="lead reveal" style="margin-left:auto;margin-right:auto">Satu Langkah Sejuta Kebaikan — platform PEROKOK PINTAR dijalankan oleh perusahaan berbadan hukum dengan izin yang jelas.</p>
+  </div>
+  <div class="people">
+   <figure class="person reveal"><div class="pf"><img src="img/komisaris.webp" alt="Tuti YSR, Komisaris Utama" loading="lazy"></div><figcaption><b>TUTI YSR</b><span>Komisaris Utama · PT. Laku Laku Niaga</span></figcaption></figure>
+   <figure class="person reveal"><div class="pf"><img src="img/direktur.webp" alt="Donie SLM, Direktur Utama" loading="lazy"></div><figcaption><b>DONIE SLM</b><span>Direktur Utama · PT. Laku Laku Niaga</span></figcaption></figure>
+  </div>
+  <h3 class="legh reveal">Legalitas Perusahaan</h3>
+  <div class="legal reveal">
+   <button type="button" class="lg" data-i="1"><img src="img/legal-1.webp" alt="SK Pengesahan Badan Hukum PT Laku Laku Niaga" loading="lazy"></button>
+   <button type="button" class="lg" data-i="2"><img src="img/legal-2.webp" alt="Perizinan berusaha berbasis risiko (NIB)" loading="lazy"></button>
+   <button type="button" class="lg" data-i="3"><img src="img/legal-3.webp" alt="NPPBKC pengusaha pabrik hasil tembakau" loading="lazy"></button>
+   <button type="button" class="lg" data-i="4"><img src="img/legal-4.webp" alt="Surat keterangan terdaftar pajak" loading="lazy"></button>
+   <button type="button" class="lg" data-i="5"><img src="img/legal-5.webp" alt="NPWP dan rekening perusahaan" loading="lazy"></button>
+  </div>
+  <p class="note" style="text-align:center;color:#9fc2ae">Ketuk atau klik dokumen untuk memperbesar.</p>
+ </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button type="button" class="lbx" aria-label="Tutup">×</button><img id="lbi" alt=""></div>
+
+<section class="sec" id="edukasi" style="background:#f3f8ee">
+ <div class="wrap">
+  <div class="edu reveal">
+   <div class="ph"><img src="img/yasin.webp" alt="Mr. Yasin" width="320" height="320" loading="lazy"></div>
+   <div>
+    <span class="eyebrow">Edukasi &amp; Pendampingan</span>
+    <h2>Masih ada yang ingin ditanyakan?</h2>
+    <p class="lead">Untuk edukasi dan penjelasan lebih lanjut tentang sistem PEROKOK PINTAR, hubungi <b class="nb">Mr.&nbsp;Yasin</b> langsung lewat WA.</p>
+    <div class="cta-row" style="margin-top:24px">
+     <a class="btn wa" href="https://wa.me/6285876454886?text=Halo%20Mr.%20Yasin%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20Perokok%20Pintar." target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WA : 085876454886</a>
+     <a class="btn btn-dk" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Daftar Sekarang →</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec dark final">
+ <img class="gm2 l" src="img/gm-tunjuk.webp" alt="">
+ <img class="gm2 r" src="img/gm-lambai.webp" alt="">
+ <div class="wrap">
+  <span class="eyebrow">Saatnya Berubah</span>
+  <h2>Bergabung atau tidak, Anda tetap merokok. Jadilah PEROKOK PINTAR.</h2>
+  <p class="lead" style="margin:16px auto 30px">Dari perokok konvensional menjadi bagian komunitas — kebiasaan yang sama, dengan sistem yang bekerja untuk Anda.</p>
+  <a class="btn btn-gold" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Daftar Sekarang →</a>
+  <p style="margin-top:34px;font-weight:800;color:var(--gold)">Salam SUKSES! · SEE YOU AT THE TOP!</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img class="logo" src="img/logo.webp" alt="Perokok Pintar">
+  <p><b>Komunitas PEROKOK PINTAR</b> · PT. Laku Laku Niaga</p>
+  <p style="margin-top:6px"><a href="https://www.lakulakuniaga.online" target="_blank" rel="noopener">www.lakulakuniaga.online</a> · Edukasi: <a href="https://wa.me/6285876454886" target="_blank" rel="noopener" style="white-space:nowrap">Mr.&nbsp;Yasin WA : 085876454886</a></p>
+  <p style="margin-top:14px;font-size:12.5px">Produk tembakau hanya untuk perokok dewasa (18 tahun ke atas). Angka bonus dan potensi mengikuti skema perusahaan dan syarat yang tertera pada tiap bagian.</p>
+ </div>
+</footer>
+
+<a class="wafab" href="https://wa.me/6285876454886?text=Halo%20Mr.%20Yasin%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20Perokok%20Pintar." target="_blank" rel="noopener" aria-label="WhatsApp Mr. Yasin"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const vm=document.getElementById('vmain'),items=[...document.querySelectorAll('#chap li')];
+items.forEach(li=>li.addEventListener('click',()=>{vm.currentTime=+li.dataset.t;vm.play()}));
+vm.addEventListener('timeupdate',()=>{let on=0;items.forEach((li,i)=>{if(vm.currentTime>=+li.dataset.t)on=i});items.forEach((li,i)=>li.classList.toggle('on',i===on))});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.lg').forEach(b=>b.addEventListener('click',()=>{lbi.src='img/legal-'+b.dataset.i+'.webp';lbi.alt=b.firstElementChild.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const TUT=[
+{k:'daftar',n:'Daftar Akun',f:'tut-daftar',t:'Cara daftar PEROKOK PINTAR',d:'Buat akun baru, isi data diri, lalu aktifkan dengan PIN. Durasi sekitar 50 detik.',s:['Pastikan SPONSOR sudah benar sebelum mulai','Masukkan username yang ingin digunakan','Isi data diri: nama lengkap sesuai KTP, NIK, email, dan nomor WhatsApp','Isi rekening pencairan: bank dan nomor rekening','Buat password minimal 6 karakter','Pastikan data benar, lalu klik DAFTAR SEKARANG','Pilih agen, lalu pilih AMBIL DI AGEN atau DIKIRIM','Jika muncul PIN VALID, klik AKTIFKAN — akun aktif']},
+{k:'pin',n:'Beli PIN Aktivasi',f:'tut-pin',t:'Cara membeli PIN Aktivasi',d:'Beli PIN untuk aktivasi akun. Bisa bayar dengan transfer atau dengan Saldo jika cukup.',s:['Klik ikon garis tiga di pojok kanan atas','Pilih menu PIN Aktivasi','Klik tombol Beli PIN','Masukkan jumlah PIN yang ingin dibeli','Tips: saldo cukup? Bisa bayar pakai Saldo','Transfer sesuai nominal ke rekening PT. Laku Laku Niaga','Upload bukti transfer, lalu klik Konfirmasi Pembayaran']},
+{k:'dplus',n:'Belanja D-Plus',f:'tut-dplus',t:'Cara belanja D-Plus',d:'Ambil paket Distributor Plus (Silver, Gold, atau Platinum) lewat menu Produk.',s:['Klik menu PRODUK','Pilih paket BELANJA D-PLUS, lalu Tambah ke Keranjang','Klik ikon keranjang di kanan atas','Pilih metode pengiriman: DIKIRIM (isi alamat lengkap) atau AMBIL DI AGEN','Transfer sesuai nominal ke rekening PT. Laku Laku Niaga','Upload bukti transfer, lalu klik Konfirmasi Pembayaran','Tunggu verifikasi dan penyelesaian pesanan']},
+{k:'ro',n:'Pembelian RO',f:'tut-ro',t:'Cara pembelian Repeat Order (RO)',d:'Belanja ulang produk lewat menu Produk. Jumlah mengikuti kelipatan 10 bungkus.',s:['Klik menu PRODUK','Pilih BELANJA RO, lalu tambahkan ke keranjang','Klik ikon keranjang di sebelah kanan atas','Tentukan jumlah produk RO (kelipatan 10 bungkus)','Pilih metode pengiriman: dikirim dengan mengisi alamat, atau diambil langsung di agen','Transfer sesuai nominal tepat ke rekening PT. Laku Laku Niaga','Upload bukti transfer, lalu klik Konfirmasi Pembayaran','Tunggu verifikasi pesanan']},
+{k:'wd',n:'Tarik Saldo (WD)',f:'tut-wd',t:'Cara WD / penarikan saldo',d:'Ajukan penarikan saldo ke rekening Anda. Ada beberapa ketentuan yang perlu diketahui.',s:['Masuk ke akun, buka halaman Beranda','Klik ikon menu (garis tiga)','Pilih menu PENARIKAN','Masukkan NOMINAL saldo yang ingin ditarik','Jika sudah sesuai, klik AJUKAN PENARIKAN','Tunggu proses — penarikan diproses setiap hari','Perhatikan ketentuan: ada biaya admin tetap; detailnya tertera di halaman Penarikan']},
+{k:'agen',n:'Akun AGEN',f:'tutorial-agen',t:'Tutorial akun AGEN',d:'Kelola stok, jual per-bungkus, belanja ulang, dan kirim pesanan distributor. Durasi sekitar 4,5 menit.',s:['Login akun Distributor, klik menu AGEN','Beranda: saldo Agen, saldo Utama, pesanan, nilai stock','Produk: cek stok slop (dalam bungkus) dan stok PIN','Jual: username pembeli → CEK → produk → jumlah → Catat Penjualan','Katalog: belanja ulang (RO) AGEN, bayar Saldo Agen atau transfer, lalu Konfirmasi Terima','Kirim: proses pesanan, isi nomor resi (opsional), klik KIRIM, lalu SELESAIKAN','Setelah SELESAI, saldo modal dan bonus AGEN masuk otomatis']}
+];
+const tabs=document.getElementById('ttabs'),tv=document.getElementById('tv');
+function showT(i){const x=TUT[i];tv.pause();tv.src='media/'+x.f+'.mp4';tv.poster='media/'+x.f+'.jpg';tv.load();
+ document.getElementById('tt').textContent=x.t;document.getElementById('td').textContent=x.d;
+ document.getElementById('ts').innerHTML=x.s.map(s=>'<li>'+s+'</li>').join('');
+ [...tabs.children].forEach((b,j)=>b.classList.toggle('on',j===i));}
+TUT.forEach((x,i)=>{const b=document.createElement('button');b.className='ttab';b.type='button';b.setAttribute('role','tab');b.textContent=x.n;b.onclick=()=>showT(i);tabs.appendChild(b)});
+showT(0);
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
+</script>
+</body>
+</html>
