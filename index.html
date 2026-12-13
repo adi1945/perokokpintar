@@ -131,7 +131,8 @@ tr:last-child td{border-bottom:0}
 /* video */
 .vmain{margin-top:36px;display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:start}
 .vbox{position:relative;border-radius:24px;overflow:hidden;border:4px solid var(--g1);box-shadow:10px 12px 0 rgba(6,54,30,.2);background:#000}
-.vbox video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+.vbox video,.vbox iframe{width:100%;display:block;aspect-ratio:16/9;background:#000;border:0}
+.phone iframe{width:100%;height:100%;border:0;display:block;background:#000}
 .chap{list-style:none;display:grid;gap:8px;max-height:440px;overflow:auto;padding-right:6px}
 .chap li{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.2s}
 .chap li:hover,.chap li.on{border-color:var(--gold2);background:var(--cream)}
@@ -422,7 +423,7 @@ footer .logo{height:64px;margin:0 auto 12px}
   <h2 class="reveal">Lihat penjelasan lengkapnya</h2>
   <p class="lead reveal">Satu video presentasi menyeluruh dan satu video perkenalan singkat. Putar langsung di sini; tutorial langkah demi langkah ada di bagian berikutnya.</p>
   <div class="vmain">
-   <div class="vbox reveal"><video id="vmain" src="media/presentasi.mp4" poster="media/presentasi.jpg" controls playsinline preload="none"></video></div>
+   <div class="vbox reveal"><div id="vmain"></div></div>
    <ul class="chap" id="chap">
     <li data-t="0"><span>0:00</span>Pengeluaran jadi income</li>
     <li data-t="20"><span>0:20</span>Platform &amp; terobosan baru</li>
@@ -450,7 +451,7 @@ footer .logo{height:64px;margin:0 auto 12px}
   <p class="lead reveal">Dari daftar sampai tarik saldo — pilih topiknya, tonton videonya, dan ikuti daftar langkah di sebelahnya.</p>
   <div class="ttabs reveal" id="ttabs" role="tablist"></div>
   <div class="tpanel reveal">
-   <div class="phone"><video id="tv" controls playsinline preload="none"></video></div>
+   <div class="phone"><iframe id="tv" title="Video tutorial" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
    <div class="tinfo">
     <h3 id="tt"></h3>
     <p id="td" class="tdesc"></p>
@@ -552,9 +553,11 @@ footer .logo{height:64px;margin:0 auto 12px}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const vm=document.getElementById('vmain'),items=[...document.querySelectorAll('#chap li')];
-items.forEach(li=>li.addEventListener('click',()=>{vm.currentTime=+li.dataset.t;vm.play()}));
-vm.addEventListener('timeupdate',()=>{let on=0;items.forEach((li,i)=>{if(vm.currentTime>=+li.dataset.t)on=i});items.forEach((li,i)=>li.classList.toggle('on',i===on))});
+const items=[...document.querySelectorAll('#chap li')];let yp=null,ypReady=false;
+const yt=document.createElement('script');yt.src='https://www.youtube.com/iframe_api';document.head.appendChild(yt);
+window.onYouTubeIframeAPIReady=function(){yp=new YT.Player('vmain',{videoId:'uyZwem7mWj8',playerVars:{rel:0,modestbranding:1,playsinline:1},events:{onReady:()=>{ypReady=true;
+ setInterval(()=>{if(!yp.getCurrentTime)return;const c=yp.getCurrentTime();let on=0;items.forEach((li,i)=>{if(c>=+li.dataset.t)on=i});items.forEach((li,i)=>li.classList.toggle('on',i===on))},500)}}})};
+items.forEach(li=>li.addEventListener('click',()=>{if(ypReady){yp.seekTo(+li.dataset.t,true);yp.playVideo()}}));
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
 document.querySelectorAll('.lg').forEach(b=>b.addEventListener('click',()=>{lbi.src='img/legal-'+b.dataset.i+'.webp';lbi.alt=b.firstElementChild.alt;lb.classList.add('on')}));
 lb.addEventListener('click',()=>lb.classList.remove('on'));
@@ -568,7 +571,8 @@ const TUT=[
 {k:'agen',n:'Akun AGEN',f:'tutorial-agen',t:'Tutorial akun AGEN',d:'Kelola stok, jual per-bungkus, belanja ulang, dan kirim pesanan distributor. Durasi sekitar 4,5 menit.',s:['Login akun Distributor, klik menu AGEN','Beranda: saldo Agen, saldo Utama, pesanan, nilai stock','Produk: cek stok slop (dalam bungkus) dan stok PIN','Jual: username pembeli → CEK → produk → jumlah → Catat Penjualan','Katalog: belanja ulang (RO) AGEN, bayar Saldo Agen atau transfer, lalu Konfirmasi Terima','Kirim: proses pesanan, isi nomor resi (opsional), klik KIRIM, lalu SELESAIKAN','Setelah SELESAI, saldo modal dan bonus AGEN masuk otomatis']}
 ];
 const tabs=document.getElementById('ttabs'),tv=document.getElementById('tv');
-function showT(i){const x=TUT[i];tv.pause();tv.src='media/'+x.f+'.mp4';tv.poster='media/'+x.f+'.jpg';tv.load();
+const YID={daftar:'-_1KGbYV5tE',pin:'jHD2oFXaxcE',dplus:'5zmJKBP_HyU',ro:'UQmnqvqABJg',wd:'TdoP_3oxerA',agen:'x-cyqSvXEwM'};
+function showT(i){const x=TUT[i];tv.src='https://www.youtube.com/embed/'+YID[x.k]+'?rel=0&modestbranding=1&playsinline=1';
  document.getElementById('tt').textContent=x.t;document.getElementById('td').textContent=x.d;
  document.getElementById('ts').innerHTML=x.s.map(s=>'<li>'+s+'</li>').join('');
  [...tabs.children].forEach((b,j)=>b.classList.toggle('on',j===i));}
