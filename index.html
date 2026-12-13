@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
@@ -177,6 +177,11 @@ footer .logo{height:64px;margin:0 auto 12px}
 .person span{display:block;color:#c4e0cf;font-size:14.5px;font-weight:600;margin-top:2px}
 .legh{text-align:center;margin-top:60px;font-size:clamp(22px,3vw,32px);color:var(--gold)}
 .legal{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:34px}
+.gl{display:block;width:100%;aspect-ratio:1/1;padding:0;border:0;background:#dfe9dc;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 5px 14px rgba(6,54,30,.18);transition:.2s}
+.gl:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(6,54,30,.28)}
+.gl img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+@media(max-width:640px){.gal{grid-template-columns:repeat(3,1fr);gap:6px}.gl{border-radius:10px}}
 .lg{flex:1 1 170px;max-width:210px;border:0;background:none;cursor:zoom-in;padding:0;transition:.2s}
 .lg:hover{transform:translateY(-6px)}
 .lg img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
@@ -225,7 +230,7 @@ footer .logo{height:64px;margin:0 auto 12px}
   <a class="brand" href="#top"><img src="img/logo.webp" alt="Perokok Pintar"><span>PEROKOK PINTAR</span></a>
   <ul>
    <li><a href="#tentang">Tentang</a></li><li><a href="#produk">Produk</a></li><li><a href="#langkah">3 Langkah</a></li>
-   <li><a href="#bonus">Bonus</a></li><li><a href="#karir">Karir</a></li><li><a href="#video">Video</a></li><li><a href="#tutorial">Tutorial</a></li><li><a href="#agen">Akun Agen</a></li><li><a href="#edukasi">Hubungi</a></li>
+   <li><a href="#bonus">Bonus</a></li><li><a href="#karir">Karir</a></li><li><a href="#video">Video</a></li><li><a href="#tutorial">Tutorial</a></li><li><a href="#agen">Akun Agen</a></li><li><a href="#komunitas">Komunitas</a></li><li><a href="#edukasi">Hubungi</a></li>
   </ul>
   <a class="btn btn-gold" href="https://lakulakuniaga.online/reg/smart1945" target="_blank" rel="noopener">Gabung</a>
  </div>
@@ -485,6 +490,15 @@ footer .logo{height:64px;margin:0 auto 12px}
  </div>
 </section>
 
+<section class="sec" id="komunitas" style="background:#f3f8ee">
+ <div class="wrap">
+  <span class="eyebrow">Komunitas</span>
+  <h2 class="reveal">Momen bersama komunitas Perokok Pintar</h2>
+  <p class="lead reveal">Keseruan para anggota saat kumpul, menikmati produk PATRIA, dan belajar bersama.</p>
+  <div class="gal reveal" id="gal"></div>
+ </div>
+</section>
+
 <section class="sec dark" id="perusahaan">
  <div class="wrap">
   <div style="text-align:center">
@@ -562,6 +576,10 @@ const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
 document.querySelectorAll('.lg').forEach(b=>b.addEventListener('click',()=>{lbi.src='img/legal-'+b.dataset.i+'.webp';lbi.alt=b.firstElementChild.alt;lb.classList.add('on')}));
 lb.addEventListener('click',()=>lb.classList.remove('on'));
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const gal=document.getElementById('gal');
+for(let n=1;n<=20;n++){const b=document.createElement('button');b.type='button';b.className='gl';b.setAttribute('aria-label','Perbesar foto komunitas '+n);
+ b.innerHTML='<img src="img/gal-t'+n+'.webp" alt="Foto komunitas Perokok Pintar '+n+'" loading="lazy">';
+ b.onclick=()=>{lbi.src='img/gal-'+n+'.webp';lbi.alt='Foto komunitas Perokok Pintar '+n;lb.classList.add('on')};gal.appendChild(b)}
 const TUT=[
 {k:'daftar',n:'Daftar Akun',f:'tut-daftar',t:'Cara daftar PEROKOK PINTAR',d:'Buat akun baru, isi data diri, lalu aktifkan dengan PIN. Durasi sekitar 50 detik.',s:['Pastikan SPONSOR sudah benar sebelum mulai','Masukkan username yang ingin digunakan','Isi data diri: nama lengkap sesuai KTP, NIK, email, dan nomor WhatsApp','Isi rekening pencairan: bank dan nomor rekening','Buat password minimal 6 karakter','Pastikan data benar, lalu klik DAFTAR SEKARANG','Pilih agen, lalu pilih AMBIL DI AGEN atau DIKIRIM','Jika muncul PIN VALID, klik AKTIFKAN — akun aktif']},
 {k:'pin',n:'Beli PIN Aktivasi',f:'tut-pin',t:'Cara membeli PIN Aktivasi',d:'Beli PIN untuk aktivasi akun. Bisa bayar dengan transfer atau dengan Saldo jika cukup.',s:['Klik ikon garis tiga di pojok kanan atas','Pilih menu PIN Aktivasi','Klik tombol Beli PIN','Masukkan jumlah PIN yang ingin dibeli','Tips: saldo cukup? Bisa bayar pakai Saldo','Transfer sesuai nominal ke rekening PT. Laku Laku Niaga','Upload bukti transfer, lalu klik Konfirmasi Pembayaran']},
