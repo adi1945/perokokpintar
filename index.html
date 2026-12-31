@@ -9,6 +9,10 @@
 <meta property="og:description" content="Daftar jadi Distributor Rp 50.000, ikuti 4 langkah, dan pelajari seluruh skema bonus lewat video.">
 <meta property="og:image" content="media/presentasi.jpg">
 <link rel="icon" href="img/logo.webp">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#04281a">
+<link rel="apple-touch-icon" href="img/icon-apple.png">
+<meta name="apple-mobile-web-app-title" content="Perokok Pintar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -607,6 +611,14 @@ function showT(i){const x=TUT[i];tv.src='https://www.youtube.com/embed/'+YID[x.k
 TUT.forEach((x,i)=>{const b=document.createElement('button');b.className='ttab';b.type='button';b.setAttribute('role','tab');b.textContent=x.n;b.onclick=()=>showT(i);tabs.appendChild(b)});
 showT(0);
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
+</script>
+<button type="button" id="pwa" class="btn btn-gold" hidden style="position:fixed;left:16px;bottom:18px;z-index:60;border:0;cursor:pointer">⬇ Pasang Aplikasi</button>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+let ip;const pwa=document.getElementById('pwa');
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;pwa.hidden=false});
+pwa.onclick=async()=>{pwa.hidden=true;ip.prompt();await ip.userChoice};
+addEventListener('appinstalled',()=>{pwa.hidden=true});
 </script>
 </body>
 </html>
